@@ -1,0 +1,102 @@
+{
+  "id": "one-more-bowl",
+  "num": 2,
+  "cover": "mother",
+  "title": "One More Bowl",
+  "stage": "Penulisan",
+  "idea": "Sejak semua anak pindah rumah, Ibu tetap menaruh dua mangkuk di meja. Siapa yang duduk di kursi seberang?",
+  "language": "EN",
+  "seconds": 24,
+  "test": 3,
+  "style": "Vertical 9:16. Dark minimalist 2D cut-paper animation, flat navy silhouettes, textured paper grain, ice-blue rim and warm amber light. Match the episode reference.",
+  "constraints": "One continuous shot. No written text, captions, logos, speech, lip movement or music. No 3D or realistic skin.",
+  "reference": "Gunakan covers/Mother.png sebagai acuan tokoh dan gaya di Google Flow.",
+  "caption": "A little more soup. A place at the table. Who would you invite?\n\n#ShortFilm #Kindness",
+  "fallback": "Gunakan potongan ke detail benda jika perpindahan posisi tangan tidak konsisten.",
+  "scenes": [
+    {
+      "name": "Dua mangkuk",
+      "seconds": 4,
+      "note": "Dekatkan kamera ke dua mangkuk yang sama.",
+      "shot": "Overhead shot. Under a golden pendant lamp, two ivory bowls rest on a wooden table. Steam curls up in the silence. A spoon clinks.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "Mom still set the table for two."
+        ]
+      ],
+      "uid": "one-more-bowl1"
+    },
+    {
+      "name": "Kursi kosong",
+      "seconds": 4,
+      "note": "Tahan gambar setelah Ibu duduk.",
+      "shot": "Wide side view. An older woman with a silver bun and ochre blouse sits at the table, facing an empty chair. Night rain taps the window.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "All of us had moved away."
+        ]
+      ],
+      "uid": "one-more-bowl2"
+    },
+    {
+      "name": "Ketukan",
+      "seconds": 4,
+      "note": "Ketukan pelan memutus suara jam.",
+      "shot": "Medium close-up. Two soft knocks. The silver-haired woman looks up from her bowl toward the door at screen left.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "Then I heard two little knocks."
+        ]
+      ],
+      "uid": "one-more-bowl3"
+    },
+    {
+      "name": "Tamu",
+      "seconds": 4,
+      "note": "Perlihatkan tongkat lebih dahulu.",
+      "shot": "Low fixed view toward the doorway. A wooden walking stick enters first, followed by a neighbor in a faded teal coat. Quiet footsteps.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "It was Mr. Lee from upstairs."
+        ]
+      ],
+      "uid": "one-more-bowl4"
+    },
+    {
+      "name": "Makan malam",
+      "seconds": 4,
+      "note": "Fokus pada tindakan mendorong mangkuk.",
+      "shot": "From the side, the woman gently slides an ivory bowl across the table. The neighbor takes the opposite seat. Soft scrape of wood.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "His wife had passed away in June."
+        ]
+      ],
+      "uid": "one-more-bowl5"
+    },
+    {
+      "name": "Dua sendok",
+      "seconds": 4,
+      "note": "Akhiri saat keduanya mulai makan.",
+      "shot": "Wide locked shot of the two elderly neighbors sharing a meal in a circle of amber light. Two spoons quietly clink against porcelain.",
+      "cues": [
+        [
+          0.2,
+          3.7,
+          "Neither of them ate alone again."
+        ]
+      ],
+      "uid": "one-more-bowl6"
+    }
+  ]
+}
