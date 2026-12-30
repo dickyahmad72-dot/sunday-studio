@@ -1,0 +1,16 @@
+Gunakan Style-C.png di folder utama sebagai acuan tokoh, palet dan ruang untuk tiap klip di Video → Ingredients. HP Ayah hitam, HP anak putih gading, remote bertombol jingga.
+
+ALTERNATIF ADEGAN 04  /  JIKA MEMAKAI GAMBAR C SEBAGAI START FRAME
+
+Animate the supplied vertical 9:16 illustration in its original flat cut-paper style. Keep the same framing. The father is already holding his black phone in both hands. His eyes dip toward the screen, he pauses, then taps once with his thumb. The small TV remote stays absolutely still on the sofa. Rain moves outside, lamp stays steady. Hold his quiet expression. No camera cut, text, dialogue or music. Only rain and a soft cloth rustle.
+
+PENYELESAIAN
+
+• Sambungkan dengan potongan langsung. Bedakan HP hitam Ayah, HP putih gading anak, dan remote bertombol jingga.
+• Jika layar TV gagal berubah di adegan 03, potong tepat di bunyi klik ke gambar TV yang sudah menampilkan matahari dan bukit. Hilangkan desis seketika.
+• Pakai satu lapisan suara hujan yang pelan sepanjang 28 detik. Jika suara bawaan klip tidak konsisten, senyapkan dan tambahkan efek saat editing. Letakkan klik sekitar detik 11 dan getaran HP anak sekitar detik 18,2 serta 18,9.
+• Impor The_Sunday_Call_EN.srt sesudah menyusun keenam klip. Cocokkan lagi waktunya dengan rekaman suara. Posisi teks putih di bawah tengah, jauh dari tombol Reels dan tangan tokoh.
+• Cek tanpa suara. Penonton perlu melihat tiga hal dengan jelas, yaitu TV kembali normal, Ayah menelepon, dan HP anak menyala dari balik pintu.
+
+Panduan resmi Google Flow
+https://support.google.com/flow/answer/16353334?hl=en
