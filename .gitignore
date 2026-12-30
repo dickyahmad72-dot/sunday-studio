@@ -1,0 +1,26 @@
+.DS_Store
+Thumbs.db
+*.swp
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+node_modules/
+private/
+exports/
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3
+# Browser backups and new local episode folders
+*.backup.json
+/episodes/*
+!/episodes/01-the-sunday-call/
+!/episodes/02-one-more-bowl/
+!/episodes/03-the-second-umbrella/
+/episodes/*/paket-*/
+/episodes/02-one-more-bowl/paket/
+/episodes/03-the-second-umbrella/paket/
