@@ -1,0 +1,66 @@
+{
+  "id": "second-umbrella",
+  "num": 3,
+  "cover": "train",
+  "title": "The Second Umbrella",
+  "stage": "Ide",
+  "idea": "Seorang komuter membawa dua payung setiap hujan. Satu untuk dirinya, satu untuk meneruskan kebaikan orang asing.",
+  "language": "EN",
+  "seconds": 24,
+  "test": 3,
+  "style": "Vertical 9:16. Dark minimalist 2D cut-paper animation, flat navy silhouettes, textured paper grain, ice-blue rim and warm amber light. Match the episode reference.",
+  "constraints": "One continuous shot. No written text, captions, logos, speech, lip movement or music. No 3D or realistic skin.",
+  "reference": "Gunakan covers/Train.png sebagai acuan tokoh dan gaya di Google Flow.",
+  "caption": "",
+  "fallback": "Gunakan potongan ke detail benda jika perpindahan posisi tangan tidak konsisten.",
+  "scenes": [
+    {
+      "name": "Peron",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella1"
+    },
+    {
+      "name": "Payung kuning",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella2"
+    },
+    {
+      "name": "Hujan turun",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella3"
+    },
+    {
+      "name": "Penumpang terakhir",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella4"
+    },
+    {
+      "name": "Pemberian",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella5"
+    },
+    {
+      "name": "Kereta pergi",
+      "seconds": 4,
+      "note": "",
+      "shot": "",
+      "cues": [],
+      "uid": "second-umbrella6"
+    }
+  ]
+}
